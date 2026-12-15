@@ -1,5 +1,6 @@
 # Research Journal: First Semester (Weeks 01 to 27)
 January 12, 2026 - July 19, 2026
+
 **Project:** Pharmacovigilance & Predictive Modeling for Protease Inhibitors  
 **Program:** UDLAP Honors Program  
 **Researcher:** Lissel Erandi Flores Polvo  
