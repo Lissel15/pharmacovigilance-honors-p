@@ -17,7 +17,8 @@ Scripts for descriptive statistics and vocabulary extraction from pharmacovigila
     └── Vocabulary/
         ├── vocab_reactions.py       # vocabulary from the structured reactions column
         ├── vocab_narrative.py       # vocabulary from narratives (Stanza, i2b2 NER)
-        ├── clean_narrative_vocab.py # cleans the narrative vocabulary
+        ├── clean_narrative_vocab.py # cleans the narrative vocabulary        
+        ├── search_cui.py            # classification using the UMLS API
         └── top_reactions.py # top 15 reactions from the narrative vocabulary 
 ```
 
@@ -71,6 +72,7 @@ python vocab_reactions.py         # reaction vocabulary from ADR_COL
 python vocab_narrative.py         # narrative vocabulary (Stanza)
 python clean_narrative_vocab.py   # cleaned vocabulary
 python top_reacciones.py          # top 15 reactions
+python search_cui.py              # classification by CUI
 ```
 ### Keyword analysis (templates)
 
